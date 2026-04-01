@@ -1,0 +1,9 @@
+openai
+chromadb
+sentence-transformers
+requests
+rich
+pyyaml
+pypdf
+beautifulsoup4
+feedparser
